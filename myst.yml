@@ -2,14 +2,42 @@
 version: 1
 project:
   id: 32360d07-5fb7-45a7-a4ab-61bb85d1950d
-  # title:
+  title: "Let's Get Free"
+  bibliography: "Lets_Get_Free.bib"
+  github: jpowerj/lets-get-free
   # description:
   # keywords: []
-  # authors: []
-  github: https://github.com/jupyter-book/mystmd-quickstart
+  # authors: ["Jeff Jacobs"]
   # To autogenerate a Table of Contents, run "myst init --write-toc"
+  toc:
+    - file: index.md
+    - file: 01-strategic/index.md
+      children:
+        - pattern: "01-strategic/01-*.md"
+    - file: 02-probabilistic/index.md
+      children:
+        - pattern: "02-probabilistic/02-*.md"
+    - file: 03-economic/index.md
+      children:
+        - pattern: "03-economic/03-*.md"
+  math:
+    '\strat': '\textsf{#1}'
+    '\Heads': '\textsf{Heads}'
+    '\Tails': '\textsf{Tails}'
+    '\fair': '\textsf{fair}'
+    '\biased': '\textsf{biased}'
+    '\likelihood': '\mathscr{L}\left(#1\right)'
+    '\data': '\textsf{data}'
+    '\GoOut': '\textsf{Go Out}'
+    '\StayIn': '\textsf{Stay In}'
+    '\Sunny': '\textsf{Sunny}'
+    '\Rainy': '\textsf{Rainy}'
 site:
   template: book-theme
-  # options:
-  #   favicon: favicon.ico
-  #   logo: site_logo.png
+  title: "Let's Get Free"
+  options:
+    # favicon: favicon.png
+    folders: true
+    logo_text: "Let's Get Free"
+    hide_myst_branding: true
+    style: jjbook.css
